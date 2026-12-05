@@ -11,7 +11,7 @@
 
 ## Books.
 
-1. Lozano, Martin. *Applied Credit Risk Modeling with R: A Step-by-Step Guide for Business, Finance, and Risk Analysts.* Forthcoming, CRC Press, Chapman & Hall/CRC Financial Mathematics Series.
+1. Lozano, Martín. *Credit Risk Modeling with R: A Step-by-Step Guide for Business, Finance, and Risk Analysts*. 1st ed. CRC Press, Chapman and Hall/CRC Financial Mathematics Series. Forthcoming May 2027. ISBN 9781041445944. [Publisher’s page](https://www.routledge.com/Credit-Risk-Modeling-with-R-A-Step-by-Step-Guide-for-Business-Finance-and-Risk-Analysts/Lozano/p/book/9781041445944)
 
 
 ## Media.
