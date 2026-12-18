@@ -56,10 +56,10 @@
     {
       "id": "design-course-assessment-material.",
       "heading": "Design course assessment material.",
-      "text": "Design course assessment material. University of London, School of Oriental and African Studies (SOAS). MSc in Quantitative Finance and MSc in Economic Policy. 2015 – 2026. Bank Regulation and Resolution of Banking Crisis (2026). Macroeconomic Policy and Financial Markets (2026). Derivatives (2015 – 2020). Financial Engineering (2019 – 2022). Banking and Capital Markets (2019 – 2021).",
-      "list_items": 5,
+      "text": "Design course assessment material. University of London, School of Oriental and African Studies (SOAS). MSc in Quantitative Finance and MSc in Economic Policy. 2015 – 2027. The IMF and Economic Policy (2027). Bank Regulation and Resolution of Banking Crisis (2026). Macroeconomic Policy and Financial Markets (2026 – 2027). Derivatives (2015 – 2020). Financial Engineering (2019 – 2022). Banking and Capital Markets (2019 – 2021).",
+      "list_items": 6,
       "paragraphs": 1,
-      "links": "https://www.soas.ac.uk/"
+      "links": ["https://moodle.soas.ac.uk/course/view.php?id=50615", "https://www.soas.ac.uk/"]
     },
     {
       "id": "teaching.",
