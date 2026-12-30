@@ -42,7 +42,7 @@
 
 1. *European options strategy analyzer.* 2026. Author: Dr. Martín Lozano. Interactive app to design and evaluate European options strategies, combining payoff visualization with scenario-based profit and risk analysis. [Open application](https://mlozanoqf.shinyapps.io/opstr/).
 1. *Mini Crypto Miner: Eco-Friendly Proof-of-Work Challenge.* 2026. Author: Dr. Martín Lozano. Educational simulation of proof-of-work mining where users test nonces against a hash target in a local, no-crypto environment to understand mining logic and resource constraints. [Open application](https://mlozanoqf.shinyapps.io/pass/).
-1. *Credit risk in public firms.* 2023. First stage collaborators: Hernán González Aguilera and Ramiro Castellanos Barrón. [Source code on GitHub](https://github.com/mlozanoqf/RunwayFinance).
+1. *EDGAR Explorer.* 2026. Author: Dr. Martín Lozano. Interactive application for exploring annual and quarterly balance sheets and income statements from SEC EDGAR filings. Users can compare companies and industries, trace figures to their source filings, and download cross-sectional, time-series and panel data for empirical research. [Open application](https://edgar-mlozanoqf.streamlit.app/).
 
 ## Media and public engagement {#media.}
 
