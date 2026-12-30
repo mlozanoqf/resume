@@ -1,0 +1,82 @@
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const main = document.getElementById("quarto-document-content");
+  const sections = main.querySelectorAll(":scope > section.level1");
+  const menu = document.createElement("details");
+  menu.className = "cv-mobile-menu";
+  const summary = document.createElement("summary");
+  summary.textContent = "Jump to section";
+  const nav = document.createElement("nav");
+  nav.setAttribute("aria-label", "Curriculum vitae");
+  sections.forEach(section => {
+    const link = document.createElement("a");
+    // Native jumps remain responsive even when two links are used in succession.
+    link.className = "noZensmooth";
+    link.href = "#" + section.id;
+    link.textContent = section.querySelector("h1").textContent.trim();
+    link.addEventListener("click", () => { menu.open = false; });
+    nav.append(link);
+  });
+  menu.append(summary, nav);
+  sections[0].before(menu);
+
+  // Leave the original lists intact when scripting is disabled.
+  const stats = main.querySelector(".cv-supervision-stats");
+  if (!stats) return;
+  stats.querySelectorAll("a").forEach(link => link.classList.add("noZensmooth"));
+  const groups = [];
+  const searchable = "onbeforematch" in document;
+  const toggleAll = document.createElement("button");
+  toggleAll.type = "button";
+  toggleAll.className = "cv-toggle-all";
+  function updateAll() {
+    toggleAll.textContent = groups.every(group => !group.list.hidden)
+      ? "Collapse all lists" : "Expand all lists";
+  }
+
+  stats.parentElement.querySelectorAll(":scope > section.level2").forEach(level => {
+    let start = 1;
+    level.querySelectorAll(":scope > p + ol").forEach(list => {
+      const label = list.previousElementSibling;
+      const count = list.children.length;
+      list.start = start;
+      start += count;
+      list.id = "cv-list-" + (groups.length + 1);
+      const text = document.createElement("span");
+      text.id = list.id + "-label";
+      text.append(...label.childNodes);
+      const toggle = document.createElement("button");
+      toggle.type = "button";
+      toggle.setAttribute("aria-controls", list.id);
+      toggle.setAttribute("aria-describedby", text.id);
+      label.append(text, toggle);
+
+      function setOpen(open) {
+        if (open) list.removeAttribute("hidden");
+        else list.setAttribute("hidden", searchable ? "until-found" : "");
+        toggle.setAttribute("aria-expanded", String(open));
+        toggle.textContent = (open ? "Hide " : "Show ") + count +
+          (count === 1 ? " entry" : " entries");
+      }
+      toggle.addEventListener("click", () => {
+        setOpen(!!list.hidden);
+        updateAll();
+      });
+      list.addEventListener("beforematch", () => {
+        setOpen(true);
+        updateAll();
+      });
+      groups.push({ list, setOpen });
+      setOpen(count === 1 || !searchable);
+    });
+  });
+  if (!groups.length) return;
+  toggleAll.addEventListener("click", () => {
+    const expand = groups.some(group => group.list.hidden);
+    groups.forEach(group => group.setOpen(expand));
+    updateAll();
+  });
+  updateAll();
+  stats.after(toggleAll);
+});
+</script>

@@ -1,6 +1,4 @@
-# Background.
-
-## Expertise.
+# Expertise {#expertise.}
 
 **Main areas.** Finance, Economics, Statistics, Data Science and Artificial Intelligence.
 
@@ -18,27 +16,32 @@
 - **Statistical and econometric software.** Stata, EViews, Gretl, SPSS.
 - **Data visualization and scientific communication.** ggplot2, Matplotlib, Manim, OBS Studio and DaVinci Resolve.
 
-\hspace{1 mm}
-## Experience.
+# Academic and Professional Experience {#experience.}
 
-**Creator of open-access educational media (YouTube and Substack).** 2025 – current. Develop educational content on finance, econometrics, and data science through [Ah, ya entendí. on YouTube](https://www.youtube.com/@ahyaentendi) and [Ah, ya entendí. on Substack](https://substack.com/@ahyaentendi).
+## Current academic appointments
 
-**Professor of finance.** 2015 – current. [Universidad de Monterrey UDEM](https://www.udem.edu.mx/en). Department of Economics and Finance. México.
+**Professor of finance.** 2015 – Present. [Universidad de Monterrey (UDEM)](https://www.udem.edu.mx/en). Department of Economics and Finance. México.
 
-**Teaching fellow.** 2012 – current. [SOAS University of London.](https://www.soas.ac.uk/) [School of Finance and Management.](https://www.soas.ac.uk/about-soas/colleges-schools-and-departments/school-finance-and-management) United Kingdom. *Design of course assessment material, postgraduate teaching, postgraduate supervision for the MSc in Quantitative Finance and MSc in Economic Policy.*
+**Teaching fellow.** 2012 – Present. [SOAS University of London.](https://www.soas.ac.uk/) [School of Finance and Management.](https://www.soas.ac.uk/about-soas/colleges-schools-and-departments/school-finance-and-management) United Kingdom. *Design of course assessment materials, postgraduate teaching and supervision for the MSc in Quantitative Finance and MSc in Economic Policy.*
 
-**Research fellow.** 2011 – current. [Alliance Manchester Business School.](https://www.alliancembs.manchester.ac.uk/) United Kingdom. *Postgraduate supervision for the MSc Finance, MSc Financial Management & MBA.*
+**Research fellow.** 2011 – Present. [Alliance Manchester Business School.](https://www.alliancembs.manchester.ac.uk/) United Kingdom. *Postgraduate supervision for the MSc Finance, MSc Financial Management and MBA.*
 
-**Post-doctoral research fellow.** 2010 – 2012. [Alliance Manchester Business School.](https://www.alliancembs.manchester.ac.uk/) [Centre for the Analysis of Investment Risk.](https://www.alliancembs.manchester.ac.uk/research/accounting-and-finance/centre-for-the-analysis-of-investment-risk/) United Kingdom.
-
-**Pre-doctoral Marie Curie research fellow.** 2007 – 2008. [The University of Manchester.](https://www.manchester.ac.uk/) United Kingdom. *Supported by the Sixth European Community Framework Programme.*
-
-**Research assistant.** 2006 – 2007. [Instituto Complutense de Estudios Internacionales (ICEI).](https://www.ucm.es/icei) Spain. *Collaborate on European research projects in areas such as innovation and technology policy using microdata.*
-
-**Visiting PhD scholar.** 2005 – 2006. [University of the Basque Country,](https://www.ehu.eus/en/en-home) [Universidad Complutense de Madrid,](https://www.ucm.es/) [University Carlos III of Madrid](https://www.uc3m.es/Inicio). Spain.
+## Previous academic and professional appointments
 
 **Lecturer and/or supervisor.** 2002 – 2022. [The University of Manchester (Economics Department),](https://www.socialsciences.manchester.ac.uk/economics/) [University of Liverpool (Management School),](https://www.liverpool.ac.uk/management/) [London School of Business & Finance,](https://www.lsbf.org.uk/) [Universidad Complutense de Madrid,](https://www.ucm.es/) [Universidad Privada del Norte (Perú),](https://www.upn.edu.pe/) [Universidad Autónoma de Nuevo León (México),](https://www.uanl.mx/) [Tecnológico de Monterrey (México)](https://tec.mx/es).
 
+**Postdoctoral research fellow.** 2010 – 2012. [Alliance Manchester Business School.](https://www.alliancembs.manchester.ac.uk/) [Centre for the Analysis of Investment Risk.](https://www.alliancembs.manchester.ac.uk/research/accounting-and-finance/centre-for-the-analysis-of-investment-risk/) United Kingdom.
+
+**Predoctoral Marie Curie research fellow.** 2007 – 2008. [The University of Manchester.](https://www.manchester.ac.uk/) United Kingdom. *Supported by the Sixth European Community Framework Programme.*
+
+**Research assistant.** 2006 – 2007. [Instituto Complutense de Estudios Internacionales (ICEI).](https://www.ucm.es/icei) Spain. *Collaborated on European research projects in areas such as innovation and technology policy using microdata.*
+
+**Visiting PhD scholar.** 2005 – 2006. [University of the Basque Country,](https://www.ehu.eus/en/en-home) [Universidad Complutense de Madrid,](https://www.ucm.es/) [University Carlos III of Madrid](https://www.uc3m.es/Inicio). Spain.
+
 **Academic coordinator.** 2002 – 2004. Universidad Virtual, [Tecnológico de Monterrey](https://tec.mx/es). *Responsible for the delivery, maintenance and development of finance and accounting undergraduate courses.*
 
-**Wharton Global Consulting Practicum consultant.** 2001 – 2002. [EGADE Business School,](https://egade.tec.mx/es/home) and the [Wharton School of the University of Pennsylvania](https://www.wharton.upenn.edu/). *Develop the business plan for a Mexican company in the beverage industry to enter into the US market.*
+**Wharton Global Consulting Practicum consultant.** 2001 – 2002. [EGADE Business School,](https://egade.tec.mx/es/home) and the [Wharton School of the University of Pennsylvania](https://www.wharton.upenn.edu/). *Developed the business plan for a Mexican company in the beverage industry to enter the US market.*
+
+## Educational outreach
+
+**Creator of open-access educational media (YouTube and Substack).** 2025 – Present. Develop educational content on finance, econometrics, and data science through [Ah, ya entendí. on YouTube](https://www.youtube.com/@ahyaentendi) and [Ah, ya entendí. on Substack](https://substack.com/@ahyaentendi).

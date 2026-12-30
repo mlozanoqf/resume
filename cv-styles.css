@@ -378,8 +378,8 @@ main.content a {
   overflow-wrap: anywhere;
 }
 
-section[id^="experience"] > p,
-section[id^="teaching-"] > p {
+section[id^="experience"] > section > p,
+section[id="teaching."] > section > p {
   background: var(--cv-surface-soft);
   border-left: 3px solid color-mix(in srgb, var(--cv-accent) 72%, var(--cv-border));
   border-radius: 0 0.45rem 0.45rem 0;
@@ -387,7 +387,68 @@ section[id^="teaching-"] > p {
   padding: 0.72rem 0.9rem;
 }
 
+.cv-supervision-stats {
+  display: grid;
+  gap: 0.5rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 1.2rem 0 0.7rem;
+}
+
+/* Pandoc may wrap the inline links in a paragraph. */
+.cv-supervision-stats > p {
+  display: contents;
+}
+
+.cv-supervision-stats a {
+  background: var(--cv-surface-soft);
+  border-top: 2px solid var(--cv-rule);
+  color: var(--cv-heading);
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.2;
+  padding: 0.75rem;
+  text-decoration: none;
+}
+
+.cv-supervision-stats a:hover,
+.cv-supervision-stats a:focus-visible {
+  background: var(--cv-accent-soft);
+  border-color: var(--cv-accent);
+}
+
+.cv-supervision-stats strong {
+  color: var(--cv-accent-strong);
+  display: block;
+  font: 700 1.8rem/1.1 "Source Serif 4", Georgia, serif;
+  margin-bottom: 0.3rem;
+}
+
+section[id="supervision."] button {
+  background: transparent;
+  border: 1px solid var(--cv-border);
+  border-radius: 0.35rem;
+  color: var(--cv-link);
+  flex-shrink: 0;
+  font-size: 0.87rem;
+  font-weight: 600;
+  padding: 0.4rem 0.75rem;
+}
+
+section[id="supervision."] button:hover {
+  background: var(--cv-surface-soft);
+  color: var(--cv-link-hover);
+}
+
+section[id^="supervision-"] > ol[hidden="until-found"] {
+  display: block !important;
+  margin: 0;
+}
+
 section[id^="supervision-"] > p {
+  align-items: center;
+  display: flex;
+  gap: 0.5rem 1rem;
+  justify-content: space-between;
   border-bottom: 1px solid var(--cv-border);
   color: var(--cv-muted);
   font-size: 0.93rem;
@@ -396,14 +457,50 @@ section[id^="supervision-"] > p {
   padding: 0 0 0.4rem;
 }
 
-section[id^="expertise"] > p > strong:first-child,
-section[id^="service-to-the-academia"] > p > strong:first-child {
+section[id^="expertise"] > p > strong:first-child {
   display: inline-block;
   min-width: 9.5rem;
 }
 
+/* Keep course names and discontinuous teaching periods aligned. */
+section[id="teaching."] table {
+  --bs-table-bg: transparent;
+  --bs-table-color: var(--cv-ink);
+  --bs-table-border-color: var(--cv-border);
+  font-size: 0.96em;
+  line-height: 1.4;
+  margin-bottom: 1.4rem;
+  table-layout: fixed;
+  width: 100%;
+}
+
+section[id="teaching."] :is(th, td) {
+  border-color: var(--cv-border);
+  overflow-wrap: anywhere;
+  padding: 0.48rem 0.75rem;
+  vertical-align: top;
+}
+
+section[id="teaching."] th {
+  color: var(--cv-heading);
+  font-size: 0.87em;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+section[id="teaching."] tr {
+  break-inside: avoid;
+}
+
 /* Navigation */
+.cv-mobile-menu {
+  display: none;
+}
+
 #TOC {
+  max-height: calc(100vh - 3rem);
+  overflow-y: auto;
   background: color-mix(in srgb, var(--cv-surface) 92%, transparent);
   border: 1px solid var(--cv-border);
   border-radius: 0.75rem;
@@ -495,6 +592,27 @@ section[id^="service-to-the-academia"] > p > strong:first-child {
 }
 
 @media (max-width: 900px) {
+  .cv-mobile-menu {
+    background: var(--cv-surface);
+    border: 1px solid var(--cv-border);
+    border-radius: 0.5rem;
+    display: block;
+    margin-bottom: 1rem;
+  }
+
+  .cv-mobile-menu summary,
+  .cv-mobile-menu a {
+    color: var(--cv-link);
+    font-weight: 600;
+    padding: 0.65rem 1rem;
+  }
+
+  .cv-mobile-menu a {
+    border-top: 1px solid var(--cv-border);
+    display: block;
+    text-decoration: none;
+  }
+
   #quarto-content.page-columns {
     display: block;
   }
@@ -533,7 +651,39 @@ section[id^="service-to-the-academia"] > p > strong:first-child {
   }
 }
 
+@media (min-width: 901px) and (max-width: 991px) {
+  .cv-hero {
+    gap: 0.7rem;
+    grid-template-columns: minmax(0, 1fr) 112px;
+    padding-inline: 1.1rem;
+  }
+
+  .cv-contact-grid {
+    gap: 0.65rem;
+    grid-template-columns: max-content max-content;
+  }
+
+  .cv-contact-item {
+    font-size: 0.76rem;
+    gap: 0.38rem;
+  }
+}
+
 @media (max-width: 767px) {
+  .cv-supervision-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cv-supervision-stats a {
+    font-size: 0.86rem;
+    padding: 0.6rem 0.4rem;
+  }
+
+  section[id^="supervision-"] > p {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
   body {
     font-size: 0.98rem;
   }
@@ -558,13 +708,14 @@ section[id^="service-to-the-academia"] > p > strong:first-child {
   }
 
   .cv-social-links {
-    gap: 0.4rem;
-    grid-template-columns: repeat(4, 2.2rem);
+    gap: 0.3rem;
+    grid-template-columns: repeat(8, minmax(0, 2.35rem));
   }
 
   .cv-social-links a {
-    height: 2.2rem;
-    width: 2.2rem;
+    aspect-ratio: 1;
+    height: auto;
+    width: 100%;
   }
 
   .cv-contact-item {
@@ -575,14 +726,17 @@ section[id^="service-to-the-academia"] > p > strong:first-child {
     padding: 1.35rem 1.15rem 1.5rem;
   }
 
-  section[id^="expertise"] > p > strong:first-child,
-  section[id^="service-to-the-academia"] > p > strong:first-child {
+  section[id^="expertise"] > p > strong:first-child {
     display: block;
     min-width: 0;
   }
 }
 
 @media (max-width: 520px) {
+  section[id="teaching."] :is(th, td) {
+    padding: 0.42rem 0.25rem;
+  }
+
   .cv-hero {
     display: flex;
     flex-direction: column-reverse;
@@ -606,15 +760,9 @@ section[id^="service-to-the-academia"] > p > strong:first-child {
   }
 
   .cv-social-links {
-    gap: 0.38rem;
-    grid-template-columns: repeat(4, 2rem);
     margin-bottom: 1rem;
   }
 
-  .cv-social-links a {
-    height: 2rem;
-    width: 2rem;
-  }
 
   .cv-contact-item {
     font-size: 0.78rem;
@@ -656,6 +804,13 @@ section[id^="service-to-the-academia"] > p > strong:first-child {
     font-size: 9.5pt;
   }
 
+  section[id^="supervision-"] > ol[hidden] {
+    content-visibility: visible !important;
+    display: block !important;
+  }
+
+  section[id="supervision."] button,
+  .cv-mobile-menu,
   #quarto-margin-sidebar,
   #TOC,
   #progress-bar,

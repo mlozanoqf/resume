@@ -1,19 +1,27 @@
+# Academic Supervision {#supervision.}
 
-# Supervision.
+Extensive experience supervising undergraduate and postgraduate research projects, dissertations and consultancy projects across universities in Mexico, the United Kingdom and Spain.
 
+<div class="cv-supervision-stats">
+  <a href="#supervision-phd."><strong>`r totals["PhD"]`</strong> PhD co-supervision</a>
+  <a href="#supervision-msc-42-projects."><strong>`r totals["MSc"]`</strong> MSc projects</a>
+  <a href="#supervision-mba-19-projects."><strong>`r totals["MBA"]`</strong> MBA projects</a>
+  <a href="#supervision-undergraduate-56-projects."><strong>`r totals["Undergraduate"]`</strong> Undergraduate entries</a>
+</div>
 
-## Supervision: PhD.
+## PhD co-supervision {#supervision-phd.}
+
 [The University of Manchester.](https://www.manchester.ac.uk/) PhD Finance. 2010 – 2012.
 
 1. *An economic evaluation of linear SDF models: An out-of-sample assessment.* Erwin Hansen (currently professor at the University of Chile). Co-supervision.
 
+## MSc (`r totals["MSc"]` projects) {#supervision-msc-42-projects.}
 
-## Supervision: MSc (42 projects).
 [London School of Business & Finance.](https://www.lsbf.org.uk/) MSc Finance & Risk Management. 2012.
 
 1. *Asset pricing anomalies and stock return predictability: How relevant are they for the Swiss Stock market?* Julian Mittmann. Co-supervision. 2012. 
 
-[SOAS University of London.](https://www.soas.ac.uk/) MSc in Quantitative Finance and MSc in Economic Policy. 2012 – current.
+[SOAS University of London.](https://www.soas.ac.uk/) MSc in Quantitative Finance and MSc in Economic Policy. 2012 – Present.
 
 2. *The ESG-SR frontier for FTSE 100 stocks from 2019 to 2022: practical implications for ESG motivated investors.* Luca Burlon. MSc in Quantitative Finance. 2024.
 1. *Unveiling implied volatility dynamics in option pricing: A sectorial analysis.* Martina Maria Farrugia. MSc in Quantitative Finance. 2023.
@@ -27,7 +35,7 @@
 1. *Is the Irish property market contagious or simply interdependent?* Norah Daly. 2015. MSc in Quantitative Finance.
 1. *British business in El Salvador.* Zoë Rowland Smith. 2012. MSc in Economic Policy. 
 
-[Alliance Manchester Business School.](https://www.alliancembs.manchester.ac.uk/) MSc Financial Management. 2023 – current.
+[Alliance Manchester Business School.](https://www.alliancembs.manchester.ac.uk/) MSc Financial Management. 2023 – Present.
 
 13. *The Limits of Diversification in Financial Markets: A Multi-Metric, Stationary Bootstrap Comparison of Portfolio Size, Sector Coverage and Asset-Class Variety.* Khalid Almutairi, Omar Bebars, Mohammed Alharbi. 2026.
 1. *Do Neural Network Architectures Improve the Out-of-Sample Forecasting of Crude Oil Volatility More for Brent Than for WTI When Geopolitical Risk Indicators Are Included?* Sebastian Bitter, Julius Maruschka, Cezary Chodnicki, Mukaddes Zeynep Elvan, Marc Thomas. 2026.
@@ -66,14 +74,13 @@
 1. *Aplicación empírica de las medidas mentales y carteras eficientes.* Boris Castro Guevara. 2012.
 1. *Evolución temporal de la frontera media-varianza y su relación con la economía real.* Ana María Rivera Serrano. 2012.
 
-
-## Supervision: MBA (19 projects).
+## MBA (`r totals["MBA"]` projects) {#supervision-mba-19-projects.}
 
 [The University of Manchester.](https://www.manchester.ac.uk/) Full-Time MBA. 2012.
 
 1. *Not for profit MBA project: Sustainability of SafeBase (After Adoption).* Jorge Alvarez, Adriana Castellares, Kelly Higgins, Niyati Jhalaria, Siamnat Panassorn.
 
-[The University of Manchester.](https://www.manchester.ac.uk/) Global MBA. 2012 – current.
+[The University of Manchester.](https://www.manchester.ac.uk/) Global MBA. 2012 – Present.
 
 2. Abdulla Alhammadi, Clara Montero, Dilshan Jayawardane, Fahad Al Hashmi, Roy Veldhuizen, Shiela Mae Acantilado. 2026.
 1. *Financial evaluation: A new treatment for acute myeloid leukemia patients.* Jie Zhang, Jie Fang, Yanfei Pan, Jufang Qian, Yiqing Guan, Xinshu Xu. 2018.
@@ -97,10 +104,9 @@
 
 19. *Proyecto de consultoría de gestión relacionada a la vinculación estratégica entre mercadotecnia y ventas en la organización Empresa Mexicana de Manufacturas S.A. de C.V. (EMMSA).* Cesar Alejandro González Galarza, Mónica Rayos Hernández, Jorge Antonio Cisneros de Arce, Jorge Alberto Salazar Barreda. 2023
 
+## Undergraduate (`r totals["Undergraduate"]` entries) {#supervision-undergraduate-56-projects.}
 
-## Supervision: Undergraduate (56 projects).
-
-[Universidad de Monterrey UDEM.](https://www.udem.edu.mx/en) Finance, accounting, business and economics degrees. 2015  – current.
+[Universidad de Monterrey UDEM.](https://www.udem.edu.mx/en) Finance, accounting, business and economics degrees. 2015 – Present.
 
 1. Emiliano Enríquez Díaz de León, David Eugenio Martínez Nájera, Ana Sofía Rodríguez Picazo. 2028.
 1. María Jesús Arcocha Morales, Karol Castillo Martínez, Ana Paola Maldonado de la Cruz, Carmen María Salcedo Vázquez. 2027.
@@ -160,11 +166,18 @@ Emilio Zea Gómez, José Francisco León Figueroa, María Regina Ramírez Mena, 
 1. *Trends and analysis of the incorporation of the peer-to-peer markets in the economic sectors of México.* Gabriela Romeroll Angulo, Cynthia Alejandra De la Vega Oates, Dulce María Pérez Acosta, Marco Antonio Hernández Díaz. 2016.
 1. *Performance evaluation of investment strategies based on automated technical analysis algorithms.* Carlos Andrés Gutiérrez Mendivil, Danya Cecilia Martínez Ramírez, Paulina Torres Treviño, Ana María Barrera Portillo. 2016.
 
+# Personal Interests and Artistic Activities {#free-time.}
 
-# Free time.
+I love art as the expression of human creativity and imagination.
 
-I love art as the expression of human creativity and imagination. I spend some free time playing my Yamaha digital piano. I used to be an active keyboardist, piano player, and orchestra director. Most of my experience in this field has been as a musician at live concerts in Mexico and Europe, piano solo concerts, and musicals organized by the Tecnológico de Monterrey for about a decade.
+## Musical experience
+
+I spend some free time playing my Yamaha digital piano. I used to be an active keyboardist, piano player, and orchestra director. Most of my experience in this field has been as a musician at live concerts in Mexico and Europe, piano solo concerts, and musicals organized by the Tecnológico de Monterrey for about a decade.
+
+## Visual arts
 
 My top painters: Diego Rodríguez de Silva y Velázquez, Francisco José de Goya y Lucientes, Salvador Dalí, Pablo Picasso, Rufino Tamayo, Rembrandt van Rijn, among others.
+
+## Musical interests
 
 My top musicians: Chick Corea, Wynton Marsalis, Paco de Lucía, Dave Brubeck, George Gershwin, Leonard Bernstein, Andreas Vollenweider, George Winston, Suzanne Ciani, Liz Story, among others.

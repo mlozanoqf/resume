@@ -8,11 +8,15 @@ cv_source_files <- c(
   "index.qmd",
   "sections/background.qmd",
   "sections/publications.qmd",
-  "sections/conferences.qmd",
+  "sections/awards.qmd",
   "sections/education.qmd",
+  "sections/service.qmd",
+  "sections/conferences.qmd",
   "sections/teaching.qmd",
   "sections/supervision.qmd",
   "contact.html",
+  "cv-navigation.html",
+  "progressbar.html",
   "cv-styles.css"
 )
 cv_source_files <- cv_source_files[file.exists(cv_source_files)]
@@ -42,7 +46,7 @@ count_source_words <- function(paths) {
     txt <- read_utf8(path)
     txt <- gsub("(?s)```.*?```", " ", txt, perl = TRUE)
     txt <- gsub("\\[(.*?)\\]\\((.*?)\\)", "\\1", txt, perl = TRUE)
-    txt <- gsub("`[^`]*`", " ", txt, perl = TRUE)
+    txt <- gsub("`r [^`]*`|\\{#[^}]+\\}", " ", txt, perl = TRUE)
     txt <- gsub("<[^>]+>", " ", txt, perl = TRUE)
     txt <- gsub("[#*_>~\\[\\](){}]", " ", txt, perl = TRUE)
     txt <- gsub("\\s+", " ", txt, perl = TRUE)
@@ -51,6 +55,20 @@ count_source_words <- function(paths) {
   }
   sum(vapply(paths, count_one, integer(1)))
 }
+
+# Count numbered records only, not continuation lines or individual students.
+# The supervision anchors retain their original URLs even as totals change.
+supervision_totals <- function(path) {
+  lines <- readLines(path, warn = FALSE, encoding = "UTF-8")
+  headings <- grep("^## ", lines)
+  levels <- sub("^## ([^ ]+).*", "\\1", lines[headings])
+  items <- grep("^[0-9]+[.][[:space:]]+", lines)
+  counts <- tabulate(findInterval(items, headings), nbins = length(levels))
+  totals <- setNames(counts, levels)
+  stopifnot(all(totals[c("PhD", "MSc", "MBA", "Undergraduate")] > 0))
+  totals
+}
+totals <- supervision_totals("sections/supervision.qmd")
 
 cv_hash <- compute_version_hash(cv_source_files)
 cv_hash_short <- substr(cv_hash, 1, 12)
@@ -72,7 +90,7 @@ knitr::opts_chunk$set(warning = FALSE, message = FALSE)
 {{< include contact.html >}}
 ```
 
-<div class="cv-build-meta" aria-label="Document update information">
+<div id="background." class="cv-build-meta" aria-label="Document update information">
   <span>Updated <time datetime="`r format(cv_updated_date, "%Y-%m-%d")`">`r cv_updated_label`</time></span>
   <span>Version <code title="Source hash">`r cv_hash_short`</code></span>
   <span>Words <code>`r format(cv_word_count, big.mark = ",")`</code></span>
@@ -82,9 +100,13 @@ knitr::opts_chunk$set(warning = FALSE, message = FALSE)
 
 {{< include sections/publications.qmd >}}
 
-{{< include sections/conferences.qmd >}}
+{{< include sections/awards.qmd >}}
 
 {{< include sections/education.qmd >}}
+
+{{< include sections/service.qmd >}}
+
+{{< include sections/conferences.qmd >}}
 
 {{< include sections/teaching.qmd >}}
 

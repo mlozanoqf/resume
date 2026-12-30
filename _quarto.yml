@@ -25,6 +25,7 @@ format:
     link-external-newwindow: true
     include-after-body:
       - analytics_resume.html
+      - cv-navigation.html
       - progressbar.html
       - back-to-top.html
     css: cv-styles.css
