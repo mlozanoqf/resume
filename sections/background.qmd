@@ -4,16 +4,16 @@
 
 **Main areas.** Finance, Economics, Statistics, Data Science and Artificial Intelligence.
 
-**Research interests.** Empirical asset pricing; beta and SDF pricing models and tests; financial econometrics; GMM estimation and inference; portfolio allocation models and performance; computational finance; data science applications in business. Machine learning and artificial intelligence applications in finance and economics.
+**Research interests.** Empirical asset pricing, beta and stochastic discount factor (SDF) models and tests, GMM estimation and inference, portfolio allocation and performance, financial econometrics, computational finance, and applications of machine learning, artificial intelligence and data science in finance, economics and business.
 
-**Teaching interests.** Introductory economics (microeconomics, macroeconomics), economic analysis, quantitative finance, computational finance with R and Python, financial risk management, credit risk modeling, financial modeling, financial econometrics, statistics, machine learning and artificial intelligence applications in finance and economics, responsible use of generative AI in education and research, innovation.
+**Teaching interests.** Microeconomics, macroeconomics, economic analysis, statistics, quantitative finance, financial econometrics, financial modeling, financial risk management, credit risk modeling, computational finance with R and Python, applied machine learning, innovation and responsible use of generative AI in higher education.
 
 **Technical skills.**
 
 - **Programming and data analysis.** R, Python, MATLAB/Octave, SQL.
-- **Artificial intelligence and machine learning.** Supervised and unsupervised learning, neural networks, tree-based models, gradient boosting, explainable AI, predictive modeling and model validation.
-- **Generative AI.** AI-assisted programming, research workflows, academic writing, educational content development and responsible use of large language models (ChatGPT, Codex).
-- **Computational finance.** Monte Carlo simulation, numerical methods, portfolio optimization, financial forecasting, risk modeling and backtesting.
+- **Machine learning and AI.** Supervised and unsupervised learning, neural networks, tree-based models, gradient boosting, explainable AI and model validation.
+- **Generative AI.** Large language models, AI-assisted programming, academic writing and research workflows (ChatGPT, Codex).
+- **Computational methods.** Monte Carlo simulation, numerical optimization, forecasting, backtesting and predictive modeling.
 - **Reproducible research and automation.** RStudio, R Markdown, Quarto, Jupyter Notebooks, Google Colab, $\LaTeX$, Overleaf, Git, GitHub and GitHub Actions.
 - **Statistical and econometric software.** Stata, EViews, Gretl, SPSS.
 - **Data visualization and scientific communication.** ggplot2, Matplotlib, Manim, OBS Studio and DaVinci Resolve.
