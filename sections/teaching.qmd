@@ -78,7 +78,7 @@
 
 | Course | Years |
 |:------------|:-------|
-| Programming and financial modeling | Not specified |
+| Programming and financial modeling | 2018, 2019 |
 | Economics for International Business | 2014, 2018, 2019 |
 | Competitive Intelligence and Geo-economics | 2013 – 2019 |
 | Innovation Project on Regional Businesses | 2015 – 2019 |
@@ -89,7 +89,7 @@
 | Financial Sources | 2012, 2013 |
 | Financial Engineering | 2003, 2004, 2012, 2013 |
 | Project and Firm Valuation | 2011 |
-| Investments | Not specified |
+| Investments | 2018, 2019 |
 | Risk Evaluation in Financial Markets | 2002 – 2004 |
 | Foreign Investment | 2002 – 2004 |
 | Financial Economics | 2002 – 2004 |
