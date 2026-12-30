@@ -27,7 +27,7 @@
 
 ## Open-access books and educational resources {#open-access-publications.}
 
-***Topics in Quantitative Finance: Methods, Applications, and Judgment.*** 2027. An integrated approach to quantitative finance covering financial data analysis, machine learning, portfolio allocation, forecasting, asset pricing, corporate valuation, derivatives and risk management, emphasizing reproducibility in R and the development of sound financial judgment. [Companion R code.](https://github.com/mlozanoqf/judgment-r)
+[***Topics in Quantitative Finance: Methods, Applications, and Judgment.***](https://github.com/mlozanoqf/judgment-r/releases/latest/download/judgment.pdf) 2027. An integrated approach to quantitative finance covering financial data analysis, machine learning, portfolio allocation, forecasting, asset pricing, corporate valuation, derivatives and risk management, emphasizing reproducibility in R and the development of sound financial judgment. [Companion R code.](https://github.com/mlozanoqf/judgment-r)
 
 *Quantitative Finance with R.* An evolving collection of open-access online books:
 
