@@ -10,6 +10,8 @@
 
 1. Lozano, Martín. *Credit Risk Modeling with R: A Step-by-Step Guide for Business, Finance, and Risk Analysts*. 1st ed. CRC Press, Chapman and Hall/CRC Financial Mathematics Series. Forthcoming May 2027. ISBN 9781041445944. [Publisher’s page](https://www.routledge.com/Credit-Risk-Modeling-with-R-A-Step-by-Step-Guide-for-Business-Finance-and-Risk-Analysts/Lozano/p/book/9781041445944).\
    Companion code by chapter: [R](https://github.com/mlozanoqf/credit-risk-r) and [Python](https://github.com/mlozanoqf/credit-risk-py).
+1. Lozano, Martín. *Topics in Quantitative Finance: Methods, Applications, and Judgment*. 2027. Open-access book. [Full text (PDF)](https://github.com/mlozanoqf/judgment-r/releases/latest/download/judgment.pdf).\
+   Companion code by chapter: [R](https://github.com/mlozanoqf/judgment-r).
 
 ## Working papers {#working-papers.}
 
