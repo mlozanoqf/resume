@@ -27,6 +27,8 @@
 
 ## Open-access books and educational resources {#open-access-publications.}
 
+***Topics in Quantitative Finance: Methods, Applications, and Judgment.*** 2026. An integrated approach to quantitative finance covering financial data analysis, machine learning, portfolio allocation, forecasting, asset pricing, corporate valuation, derivatives and risk management, emphasizing reproducibility in R and the development of sound financial judgment. [Companion R code.](https://github.com/mlozanoqf/judgment-r)
+
 *Quantitative Finance with R.* An evolving collection of open-access online books:
 
 - [***Credit Risk Modeling with R: A Step-by-Step Guide for Business, Finance, and Risk Analysts.***](https://mlozanoqf.github.io/tutorial_arf/) *(pre-print version).* 2026. Applied and reproducible coverage of credit scoring, structural default models, credit spreads and CDS valuation, dependence modeling with copulas, portfolio credit risk, and climate-related credit risk.
