@@ -2,18 +2,21 @@
 
 ## Expertise.
 
-**Main areas.** Finance, Economics, Statistics, Data Science.
+**Main areas.** Finance, Economics, Statistics, Data Science and Artificial Intelligence.
 
-**Research interests.** Empirical asset pricing; beta and SDF pricing models and tests; financial econometrics; GMM estimation and inference; portfolio allocation models and performance; computational finance; data science applications in business.
+**Research interests.** Empirical asset pricing; beta and SDF pricing models and tests; financial econometrics; GMM estimation and inference; portfolio allocation models and performance; computational finance; data science applications in business. Machine learning and artificial intelligence applications in finance and economics.
 
 **Teaching interests.** Introductory economics (microeconomics, macroeconomics), economic analysis, quantitative finance, computational finance with R, risk management, financial modeling, financial econometrics, statistics, innovation.
 
 **Technical skills.**
 
-- Programming: R; Python; MATLAB/Octave; SQL; $\LaTeX$.
-- Reproducibility and workflow: RStudio; RMarkdown; Quarto; Jupyter Notebooks; Overleaf; Google Colab; Git/GitHub.
-- Econometrics software: Stata; EViews; Gretl; SPSS.
-- Other: OBS Studio; DaVinci Resolve (teaching and research communication).
+- **Programming and data analysis.** R, Python, MATLAB/Octave, SQL.
+- **Artificial intelligence and machine learning.** Supervised and unsupervised learning, neural networks, tree-based models, gradient boosting, explainable AI, predictive modeling and model validation.
+- **Generative AI.** AI-assisted programming, research workflows, academic writing, educational content development and responsible use of large language models (ChatGPT, Codex).
+- **Computational finance.** Monte Carlo simulation, numerical methods, portfolio optimization, financial forecasting, risk modeling and backtesting.
+- **Reproducible research and automation.** RStudio, R Markdown, Quarto, Jupyter Notebooks, Google Colab, $\LaTeX$, Overleaf, Git, GitHub and GitHub Actions.
+- **Statistical and econometric software.** Stata, EViews, Gretl, SPSS.
+- **Data visualization and scientific communication.** ggplot2, Matplotlib, Manim, OBS Studio and DaVinci Resolve.
 
 \hspace{1 mm}
 ## Experience.
