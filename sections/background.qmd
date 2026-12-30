@@ -6,7 +6,7 @@
 
 **Research interests.** Empirical asset pricing; beta and SDF pricing models and tests; financial econometrics; GMM estimation and inference; portfolio allocation models and performance; computational finance; data science applications in business. Machine learning and artificial intelligence applications in finance and economics.
 
-**Teaching interests.** Introductory economics (microeconomics, macroeconomics), economic analysis, quantitative finance, computational finance with R, risk management, financial modeling, financial econometrics, statistics, innovation.
+**Teaching interests.** Introductory economics (microeconomics, macroeconomics), economic analysis, quantitative finance, computational finance with R and Python, financial risk management, credit risk modeling, financial modeling, financial econometrics, statistics, machine learning and artificial intelligence applications in finance and economics, responsible use of generative AI in education and research, innovation.
 
 **Technical skills.**
 
